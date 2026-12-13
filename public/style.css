@@ -80,6 +80,13 @@ table.svc tr:last-child td { border-bottom: none; }
 table.svc td.name { font-weight: 600; color: var(--sage-deep); white-space: nowrap; }
 table.svc td.num { text-align: right; white-space: nowrap; font-family: Georgia, serif; color: var(--sage); }
 table.svc td.dur { white-space: nowrap; color: var(--ink-soft); font-size: 0.9rem; }
+@media (max-width: 560px) {
+  table.svc caption { padding: 12px 12px; font-size: 1.05rem; }
+  table.svc th { padding: 9px 10px; font-size: 0.72rem; letter-spacing: 0.08em; }
+  table.svc td { padding: 11px 10px; font-size: 0.88rem; }
+  table.svc td.name { white-space: normal; }
+  table.svc td.dur { font-size: 0.82rem; }
+}
 .note { font-size: 0.9rem; color: var(--ink-soft); margin-top: 14px; }
 
 /* hours */

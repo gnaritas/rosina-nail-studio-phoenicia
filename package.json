@@ -1,0 +1,9 @@
+{
+  "name": "branch-bramble-channahon-site",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
